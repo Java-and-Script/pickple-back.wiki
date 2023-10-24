@@ -1,0 +1,10 @@
+# [pickple](https://github.com/Java-and-Script/pickple-back/wiki)
+### [👨‍👩‍👧‍👦 팀 문화](https://github.com/Java-and-Script/pickple-back/wiki)
+### [❤️ 픽플 사전]()
+### [📜 페이지 별 명세]()
+### [🐈‍⬛ GitHub 규칙]()
+### [👨‍💻 코딩 컨벤션]()
+### [🛠️ 기술 스택]()
+### [⚙️ 프로젝트 설정]()
+### [🏃스프린트 ]()
+
