@@ -47,10 +47,10 @@
 ## 저희 팀원들을 소개합니다!
 <table>
  <tr>
-    <td align="center"><a href="https://github.com/1g2g"><img src="https://avatars.githubusercontent.com/kylekim2123" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/imb96"><img src="https://avatars.githubusercontent.com/jay-so" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/dlwl98"><img src="https://avatars.githubusercontent.com/Hchanghyeon" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/1eecan"><img src="https://avatars.githubusercontent.com/charlesuu" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/kylekim2123"><img src="https://avatars.githubusercontent.com/kylekim2123" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/jay-so"><img src="https://avatars.githubusercontent.com/jay-so" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/Hchanghyeon"><img src="https://avatars.githubusercontent.com/Hchanghyeon" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/charlesuu"><img src="https://avatars.githubusercontent.com/charlesuu" width="130px;" alt=""></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/kylekim2123"><b>김영주</b></a></td>
