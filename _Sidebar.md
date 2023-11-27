@@ -9,7 +9,7 @@
 ### [2.2. 서비스 정책]()
 ### [2.3. 기술 스택 및 구조도]()
 ### [2.4. ERD](https://github.com/Java-and-Script/pickple-back/wiki/ERD)
-### [2.5. API 명세]()
+### [2.5. API 명세](https://github.com/Java-and-Script/pickple-back/wiki/2.5.-API-%EB%AA%85%EC%84%B8)
 
 ## 3. 협업 및 컨벤션
 ### [3.1. 스프린트](https://github.com/Java-and-Script/pickple-back/wiki/3.1.%20%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
