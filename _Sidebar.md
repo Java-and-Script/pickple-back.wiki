@@ -14,7 +14,7 @@
 ## 3. 협업 및 컨벤션
 ### [3.1. 스프린트](https://github.com/Java-and-Script/pickple-back/wiki/3.1.%20%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 ### [3.2. 이슈 템플릿 & PR 템플릿](https://github.com/Java-and-Script/pickple-back/wiki/3.2.-%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF-&-PR-%ED%85%9C%ED%94%8C%EB%A6%BF)
-### [3.3. 버전 관리]()
+### [3.3. 버전 관리](https://github.com/Java-and-Script/pickple-back/wiki/3.3.%20%EB%B2%84%EC%A0%84%EA%B4%80%EB%A6%AC)
 ### [3.4. 코드 컨벤션]()
 ### [3.5. 패키지 구조]()
 
