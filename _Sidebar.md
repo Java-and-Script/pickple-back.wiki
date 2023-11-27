@@ -19,4 +19,5 @@
 ### [3.5. 패키지 구조](https://github.com/Java-and-Script/pickple-back/wiki/3.5.-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 
 ## 4. 공유의 장
+### [4.1. 공유 테이블](https://github.com/Java-and-Script/pickple-back/wiki/4.1.-%EA%B3%B5%EC%9C%A0-%ED%85%8C%EC%9D%B4%EB%B8%94)
 
