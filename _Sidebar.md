@@ -16,7 +16,7 @@
 ### [3.2. 이슈 템플릿 & PR 템플릿](https://github.com/Java-and-Script/pickple-back/wiki/3.2.-%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF-&-PR-%ED%85%9C%ED%94%8C%EB%A6%BF)
 ### [3.3. 버전 관리](https://github.com/Java-and-Script/pickple-back/wiki/3.3.-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC)
 ### [3.4. 코드 컨벤션](https://github.com/Java-and-Script/pickple-back/wiki/3.4.-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-### [3.5. 패키지 구조]()
+### [3.5. 패키지 구조](https://github.com/Java-and-Script/pickple-back/wiki/3.5.-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 
 ## 4. 공유의 장
 
