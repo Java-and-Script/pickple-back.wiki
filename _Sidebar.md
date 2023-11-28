@@ -1,7 +1,7 @@
 # [Home](https://github.com/Java-and-Script/pickple-back/wiki)
 
 ## 1. 팀 소개
-### [1.1. 팀명 및 팀원]()
+### [1.1. 팀명 및 팀원](https://github.com/Java-and-Script/pickple-back/wiki/1.1-%ED%8C%80%EB%AA%85-%EB%B0%8F-%ED%8C%80%EC%9B%90)
 ### [1.2. 팀 문화]()
 
 ## 2. 프로젝트 소개
